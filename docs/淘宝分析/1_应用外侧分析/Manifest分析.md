@@ -1,0 +1,58 @@
+# Manifest 文件分析
+
+首先肯定是四大件了，看看都用了什么以及名字叫什么，之前我对清单文件不屑一顾，觉得这玩意随便看看就行了，开发看的我看没用
+现在才觉得这玩意也是非常非常有用的，操作系统首要知道的就是这里面的东西
+
+## TaobaoApplication
+
+Application 是 Android 应用进程级别的全局对象，也是四大组件之外一个非常重要的应用基础类，这个类也是有生命周期的
+它启动比四大件启动早，很多很多安卓教程上来就是直接四大件走起了，这玩意甚至是后期快结束了，才告诉你，有这个东西
+
+这个东西其实很简单，你只需要问问模型就行了，让模型给你看点最简单的使用，然后补补这个生命周期
+
+## 四大组件的使用
+
+### activity
+
+首先就是 activity 了，一共有 487 个，也是非常非常多啊，当然了，普通用户用到的最多也就 30 个左右，我猜测最起码有 100 个都不维护了，但是也没删掉，对于主 activity 来说，常规我们来看两个声明
+
+```xml
+<intent-filter>
+	<action android:name="android.intent.action.MAIN"/>
+	<category android:name="android.intent.category.LAUNCHER"/>
+</intent-filter>
+```
+
+第一个是说明这个所在是 activity 是主页面，第二个说明这个可以从桌面启动，这个也是应用的入口，淘宝这个是
+
+```
+com.taobao.tao.welcome.Welcome
+```
+
+一个非常非常简单的包装层，实际内容还不知道在什么地方被包装着
+
+### provider
+
+**跨进程的数据共享接口** 它把应用内部的数据（SQLite 数据库、文件、SharedPreferences、内存对象等）封装成统一的 **URI + CRUD 接口**让其他应用或本应用其他进程通过 `ContentResolver` 来查询、插入、更新、删除数据，这个被创建了 14 份这个可以简单理解成数据库
+
+这个不是非常重要，实在是用到了再说，比如存设备注册，或者是缓存信息
+
+### service
+
+这个就非常非常重要了，因为阿里的网络框架是声明到这里了，MTOP SDK 通过它去发请求
+
+```xml
+<service
+	android:name="anetwork.channel.aidl.NetworkService"
+	android:exported="false">
+	<intent-filter>
+		<action android:name="anetwork.channel.aidl.IRemoteNetworkGetter"/>
+	</intent-filter>
+</service>
+```
+
+做了一个接口，有意思的，到时候会详细去看
+
+### receiver
+
+这个也不咋重要
