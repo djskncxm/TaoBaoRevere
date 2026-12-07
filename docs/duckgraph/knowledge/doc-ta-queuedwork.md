@@ -11,6 +11,9 @@
 - 工作任务转给 VExecutors 创建的线程池（大小 2，线程名 `tbuprofen-thread`）；finishers 的 `add()` 直接返回 true、`size()` 返回 0，看起来像空列表。
 - JADX 把 `ProxyLinkList.isWork` 还原成固定 false；应按 DEX 的两个构造器常量 0/1 理解。
 
+## 图中关系
+与 `i1d.b()` 的边是机制关联：系统 SP 的 apply 异步收尾涉及 QueuedWork，不表示这里直接调用 SP 缓存方法，也不是布尔分支。
+
 ## 边界
 失败时会尝试回退到新的 LinkedList 和原 Handler，并停止自建 HandlerThread；这是新建列表，不是原对象原样装回。外层有 catch，通常不会直接中断 Application 初始化。
 

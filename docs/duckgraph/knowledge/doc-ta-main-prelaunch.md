@@ -10,7 +10,7 @@
 这是偷看消息队列，不是在启动 Activity；旧系统和新系统 Activity 启动消息格式不同，分别用 `diq`/`ciq` 解析。取不到上下文时允许为 null，后面的启动代理会补默认上下文。
 
 ## 依据
-- 源码：`decompiled/sources/tb/v0i.java` 第 39–60 行。
+- 源码：`decompiled/sources/tb/v0i.java` 第 19–30、38–51 行。
 - 原文：`docs/淘宝分析/1_应用外侧分析/二、TaobaoApplication分析.md` 第 478、485–497 行。
 <!-- duckgraph:end id=analysis-1 -->
 

@@ -11,7 +11,7 @@
 - `BackupFastSp`：自定义 SharedPreferences 实现，构造时直接 `loadFromDisk()`；有 `.bak` 先尝试恢复，`c6g.b(xml, kv)` 优先读 kv，没有 kv 才读 xml，两者都没有就空 HashMap。
 
 ## 注意
-“实现 SharedPreferences 接口”和“底层就是系统 SP”要分开看；`BackupFastSp` 不是必须兜回 `SharedPreferencesImpl`。
+“实现 SharedPreferences 接口”和“底层就是系统 SP”要分开看；`BackupFastSp` 不是必须兜回 `SharedPreferencesImpl`。`xs80` 这一跳在图中单独用 `ta-xs80` 节点表示，避免把 `FastSpFactory.create()` 画成直接调用 `i1d.b()`。
 
 ## 依据
 - 源码：`decompiled/sources/com/taobao/android/boutique/fastsp/adapter/factory/FastSpFactory.java` 第 72–85 行。

@@ -10,7 +10,7 @@
 外层直接 run 不代表里面所有补丁操作也同步完成。补丁 DEX 加载落点是 `DexClassLoader`，具体被修的方法由实际补丁决定。
 
 ## 依据
-- 源码：`decompiled/sources/tb/x42.java` 第 80–100 行。
+- 源码：`decompiled/sources/tb/x42.java` 第 25–35、80–91 行。
 - 原文：`docs/淘宝分析/1_应用外侧分析/二、TaobaoApplication分析.md` 第 498–511 行。
 <!-- duckgraph:end id=analysis-1 -->
 

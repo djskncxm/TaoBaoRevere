@@ -10,7 +10,7 @@
 PreLaunch 内部的注册回调和提交任务才可能是后续异步执行，不能把这一行当成异步。
 
 ## 依据
-- 源码：`decompiled/sources/com/taobao/tao/TaobaoApplication.java` 第 332 行；`decompiled/sources/tb/s9t.java` 第 73–76 行。
+- 源码：`decompiled/sources/com/taobao/tao/TaobaoApplication.java` 第 332 行；`decompiled/sources/tb/s9t.java` 第 72–82 行。
 - 原文：`docs/淘宝分析/1_应用外侧分析/二、TaobaoApplication分析.md` 第 304–316、330–341 行。
 <!-- duckgraph:end id=analysis-1 -->
 

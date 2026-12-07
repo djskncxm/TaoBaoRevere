@@ -1,442 +1,628 @@
-<?xml version="1.0" encoding="utf-8"?><duckgraph version="2" entry="ta-startup">
+<?xml version="1.0" encoding="utf-8"?>
+<duckgraph version="2" entry="ta-startup">
   <entities>
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-  <node id="ta-class" name="TaobaoApplication 类声明" type="Declaration" file="../../decompiled/sources/com/taobao/tao/TaobaoApplication.java" line="46" endLine="531" prototype=""><knowledge id="doc-ta-class" file="knowledge/doc-ta-class.md"/></node><node id="ta-attach" name="attachBaseContext" type="Function" file="../../decompiled/sources/com/taobao/tao/TaobaoApplication.java" line="299" prototype="&#09;@Override // android.content.ContextWrapper&#10;&#09;public void attachBaseContext(Context context)" analysisGraph="ta-attach-flow"><knowledge id="doc-ta-attach" file="knowledge/doc-ta-attach.md"/></node><node id="ta-patch-branch" name="attach 的热修复接管分支" type="Code" file="../../decompiled/sources/com/taobao/tao/TaobaoApplication.java" line="301" endLine="305" prototype=""><knowledge id="doc-ta-patch-branch" file="knowledge/doc-ta-patch-branch.md"/></node><node id="ta-process-test" name="主进程 / 非主进程分支" type="Code" file="../../decompiled/sources/com/taobao/tao/TaobaoApplication.java" line="316" endLine="321" prototype=""><knowledge id="doc-ta-process-test" file="knowledge/doc-ta-process-test.md"/></node><node id="ta-sp-preload" name="i1d.c：预取系统 SP" type="Function" file="../../decompiled/sources/tb/i1d.java" line="93" prototype="&#09;public static void c(Context context, a aVar)" analysisGraph="ta-sp"><knowledge id="doc-ta-sp-preload" file="knowledge/doc-ta-sp-preload.md"/></node><node id="ta-isolated" name="d51.e：隔离进程检测" type="Function" file="../../decompiled/sources/tb/d51.java" line="84" prototype="&#09;public static boolean e()"><knowledge id="doc-ta-isolated" file="knowledge/doc-ta-isolated.md"/></node><node id="ta-install" name="s11.h：安装可用性检查" type="Function" file="../../decompiled/sources/tb/s11.java" line="300" prototype="&#09;public static boolean h(Context context)"><knowledge id="doc-ta-install" file="knowledge/doc-ta-install.md"/></node><node id="ta-install-branch" name="隔离 / 安装检查分支" type="Code" file="../../decompiled/sources/com/taobao/tao/TaobaoApplication.java" line="322" endLine="328" prototype=""><knowledge id="doc-ta-install-branch" file="knowledge/doc-ta-install-branch.md"/></node><node id="ta-kill" name="安装失败：killProcess 后返回" type="Code" file="../../decompiled/sources/com/taobao/tao/TaobaoApplication.java" line="325" endLine="327" prototype=""><knowledge id="doc-ta-kill" file="knowledge/doc-ta-kill.md"/></node><node id="ta-fixdoat" name="fixdoat 进程提前返回" type="Code" file="../../decompiled/sources/com/taobao/tao/TaobaoApplication.java" line="329" endLine="331" prototype=""><knowledge id="doc-ta-fixdoat" file="knowledge/doc-ta-fixdoat.md"/></node><node id="ta-prelaunch-call" name="当前线程执行 PreLaunch.run" type="Code" file="../../decompiled/sources/com/taobao/tao/TaobaoApplication.java" line="332" prototype=""><knowledge id="doc-ta-prelaunch-call" file="knowledge/doc-ta-prelaunch-call.md"/></node><node id="ta-isolated-exit" name="PreLaunch 后隔离进程返回" type="Code" file="../../decompiled/sources/com/taobao/tao/TaobaoApplication.java" line="333" endLine="335" prototype=""><knowledge id="doc-ta-isolated-exit" file="knowledge/doc-ta-isolated-exit.md"/></node><node id="ta-memory" name="n1x.a：32 位内存优化" type="Function" file="../../decompiled/sources/tb/n1x.java" line="16" prototype="    public static void a(Application application, HashMap&lt;String, Object> map)"><knowledge id="doc-ta-memory" file="knowledge/doc-ta-memory.md"/></node><node id="ta-fast-submit" name="提交第二批 FastSP 预加载" type="Code" file="../../decompiled/sources/com/taobao/tao/TaobaoApplication.java" line="347" endLine="350" prototype=""><knowledge id="doc-ta-fast-submit" file="knowledge/doc-ta-fast-submit.md"/></node><node id="ta-bootstrap-build" name="构造并绑定 bootstrap" type="Code" file="../../decompiled/sources/com/taobao/tao/TaobaoApplication.java" line="352" endLine="354" prototype=""><knowledge id="doc-ta-bootstrap-build" file="knowledge/doc-ta-bootstrap-build.md"/></node><node id="ta-gi2" name="gi2 构造：选择代理" type="Function" file="../../decompiled/sources/tb/gi2.java" line="77" prototype="    public gi2(Application application, b8l b8lVar)" analysisGraph="ta-bootstrap"><knowledge id="doc-ta-gi2" file="knowledge/doc-ta-gi2.md"/></node><node id="ta-delegate-select" name="va7.b：主分派入口" type="Function" file="../../decompiled/sources/tb/va7.java" line="34" prototype="    public static r41 b(Application application, b8l b8lVar)"><knowledge id="doc-ta-delegate-select" file="knowledge/doc-ta-delegate-select.md"/></node><node id="ta-delegate-process" name="va7.g：非主进程分派" type="Function" file="../../decompiled/sources/tb/va7.java" line="87" prototype="    public static r41 g(Context context, b8l b8lVar)"><knowledge id="doc-ta-delegate-process" file="knowledge/doc-ta-delegate-process.md"/></node><node id="ta-delegate-normal" name="va7.d：常规 / NG 代理" type="Function" file="../../decompiled/sources/tb/va7.java" line="61" prototype="    public static r41 d(Context context)"><knowledge id="doc-ta-delegate-normal" file="knowledge/doc-ta-delegate-normal.md"/></node><node id="ta-privacy" name="b8t.f：绑定隐私代理" type="Function" file="../../decompiled/sources/tb/b8t.java" line="54" prototype="    @Override // tb.r41&#10;    public void f(Application application, b8l b8lVar)"><knowledge id="doc-ta-privacy" file="knowledge/doc-ta-privacy.md"/></node><node id="ta-privacy-resume" name="b8t.l：恢复真实代理" type="Function" file="../../decompiled/sources/tb/b8t.java" line="84" prototype="    @Override // tb.igg&#10;    public void l(xhq xhqVar, xq7 xq7Var)"><knowledge id="doc-ta-privacy-resume" file="knowledge/doc-ta-privacy-resume.md"/></node><node id="ta-deferred" name="c8t.d：延迟启动绑定" type="Function" file="../../decompiled/sources/tb/c8t.java" line="218" prototype="    public final void d(Application application, b8l b8lVar)"><knowledge id="doc-ta-deferred" file="knowledge/doc-ta-deferred.md"/></node><node id="ta-ra" name="ra.a：包装 ActivityThread.mH" type="Function" file="../../decompiled/sources/tb/ra.java" line="61" prototype="    public static boolean a(a aVar)"><knowledge id="doc-ta-ra" file="knowledge/doc-ta-ra.md"/></node><node id="ta-default" name="rx6.onCreate：默认空代理" type="Function" file="../../decompiled/sources/tb/rx6.java" line="38" prototype="    @Override // tb.q41&#10;    public void onCreate()"><knowledge id="doc-ta-default" file="knowledge/doc-ta-default.md"/></node><node id="ta-tao-e" name="tao.e.e：常规启动调度" type="Function" file="../../decompiled/sources/com/taobao/android/launcher/bootstrap/tao/e.java" line="62" prototype="    @Override // tb.q41&#10;    public void e(Context context)"><knowledge id="doc-ta-tao-e" file="knowledge/doc-ta-tao-e.md"/></node><node id="ta-tao-f" name="tao.f.e：NG 启动调度" type="Function" file="../../decompiled/sources/com/taobao/android/launcher/bootstrap/tao/f.java" line="271" prototype="    @Override // tb.q41&#10;    public void e(Context context)"><knowledge id="doc-ta-tao-f" file="knowledge/doc-ta-tao-f.md"/></node><node id="ta-sto" name="sto：MessageQueue 同步屏障能力" type="Function" file="../../decompiled/sources/tb/sto.java" line="25" prototype="    public static boolean b()"><knowledge id="doc-ta-sto" file="knowledge/doc-ta-sto.md"/></node><node id="ta-queuedwork" name="AsyncSharedPreferences.e：改 QueuedWork" type="Function" file="../../decompiled/sources/com/taobao/android/tbuprofen/adapter/anr/AsyncSharedPreferences.java" line="216" prototype="    public static void e()"><knowledge id="doc-ta-queuedwork" file="knowledge/doc-ta-queuedwork.md"/></node><node id="ta-create" name="onCreate" type="Function" file="../../decompiled/sources/com/taobao/tao/TaobaoApplication.java" line="446" prototype="&#09;@Override // com.taobao.android.lifecycle.PanguApplication, android.app.Application&#10;&#09;public void onCreate()" analysisGraph="ta-oncreate"><knowledge id="doc-ta-create" file="knowledge/doc-ta-create.md"/></node><node id="ta-parent-create" name="PanguApplication.onCreate" type="Function" file="../../decompiled/sources/com/taobao/android/lifecycle/PanguApplication.java" line="203" prototype="    @Override // android.app.Application&#10;    public void onCreate()"><knowledge id="doc-ta-parent-create" file="knowledge/doc-ta-parent-create.md"/></node><node id="ta-create-isolated" name="onCreate 隔离进程返回" type="Code" file="../../decompiled/sources/com/taobao/tao/TaobaoApplication.java" line="453" endLine="456" prototype=""><knowledge id="doc-ta-create-isolated" file="knowledge/doc-ta-create-isolated.md"/></node><node id="ta-bundle" name="initAppBundle" type="Function" file="../../decompiled/sources/com/taobao/tao/TaobaoApplication.java" line="251" prototype="&#09;private void initAppBundle()" analysisGraph="ta-appbundle"><knowledge id="doc-ta-bundle" file="knowledge/doc-ta-bundle.md"/></node><node id="ta-flexa" name="Flexa 构造初始化" type="Function" file="../../decompiled/sources/com/alibaba/flexa/compat/a.java" line="142" prototype="    public a(Context context, l0c l0cVar, qcq qcqVar, wnc wncVar, jvc jvcVar, boolean z, boolean z2, boolean z3, boolean z4, String str)"><knowledge id="doc-ta-flexa" file="knowledge/doc-ta-flexa.md"/></node><node id="ta-bundle-j" name="AppBundle.j：清单与更新监听" type="Function" file="../../decompiled/sources/com/taobao/appbundle/a.java" line="188" prototype="    public final void j(com.alibaba.flexa.compat.a aVar)"><knowledge id="doc-ta-bundle-j" file="knowledge/doc-ta-bundle-j.md"/></node><node id="ta-bundle-k" name="AppBundle.k：注入 ClassLoader" type="Function" file="../../decompiled/sources/com/taobao/appbundle/a.java" line="243" prototype="    public final void k()"><knowledge id="doc-ta-bundle-k" file="knowledge/doc-ta-bundle-k.md"/></node><node id="ta-inject" name="InjectClassLoader.inject" type="Function" file="../../decompiled/sources/com/taobao/appbundle/runtime/InjectClassLoader.java" line="107" prototype="        public final PathClassLoader inject(ClassLoader originalClassloader, Context appContext) throws Exception"><knowledge id="doc-ta-inject" file="knowledge/doc-ta-inject.md"/></node><node id="ta-bootstrap-create" name="gi2.onCreate：代理转发" type="Function" file="../../decompiled/sources/tb/gi2.java" line="59" prototype="    @Override // tb.q41&#10;    public void onCreate()"><knowledge id="doc-ta-bootstrap-create" file="knowledge/doc-ta-bootstrap-create.md"/></node><node id="ta-deferred-create" name="c8t.onCreate：延迟空闲观察" type="Function" file="../../decompiled/sources/tb/c8t.java" line="173" prototype="    @Override // tb.q41&#10;    public void onCreate()"><knowledge id="doc-ta-deferred-create" file="knowledge/doc-ta-deferred-create.md"/></node><node id="ta-idle" name="jc.k：注册 IdleHandler" type="Function" file="../../decompiled/sources/tb/jc.java" line="221" prototype="    public static void k()"><knowledge id="doc-ta-idle" file="knowledge/doc-ta-idle.md"/></node><node id="ta-tao-create" name="tao.e.onCreate：通知调度器" type="Function" file="../../decompiled/sources/com/taobao/android/launcher/bootstrap/tao/e.java" line="126" prototype="    @Override // tb.q41&#10;    public void onCreate()"><knowledge id="doc-ta-tao-create" file="knowledge/doc-ta-tao-create.md"/></node><node id="ta-privacy-oncreate" name="b8t.onCreate：空分支" type="Function" file="../../decompiled/sources/tb/b8t.java" line="112" prototype="    @Override // tb.q41&#10;    public void onCreate()"><knowledge id="doc-ta-privacy-oncreate" file="knowledge/doc-ta-privacy-oncreate.md"/></node><node id="ta-tao-f-oncreate" name="tao.f.onCreate：1024 位分支" type="Function" file="../../decompiled/sources/com/taobao/android/launcher/bootstrap/tao/f.java" line="357" prototype="    @Override // tb.q41&#10;    public void onCreate()"><knowledge id="doc-ta-tao-f-oncreate" file="knowledge/doc-ta-tao-f-oncreate.md"/></node><node id="ta-prelaunch-select" name="s9t.a：选择预启动实现" type="Function" file="../../decompiled/sources/tb/s9t.java" line="31" prototype="&#09;public static s9t a(Application application, String str, String str2, boolean z)" analysisGraph="ta-prelaunch"><knowledge id="doc-ta-prelaunch-select" file="knowledge/doc-ta-prelaunch-select.md"/></node><node id="ta-prelaunch-run" name="s9t.run：先 c 再 b" type="Function" file="../../decompiled/sources/tb/s9t.java" line="73" prototype="&#09;@Override // java.lang.Runnable&#10;&#09;public void run()"><knowledge id="doc-ta-prelaunch-run" file="knowledge/doc-ta-prelaunch-run.md"/></node><node id="ta-prelaunch-crash" name="s9t.c：共同崩溃初始化" type="Function" file="../../decompiled/sources/tb/s9t.java" line="43" prototype="&#09;private void c()"><knowledge id="doc-ta-prelaunch-crash" file="knowledge/doc-ta-prelaunch-crash.md"/></node><node id="ta-main-prelaunch" name="v0i.b：主进程预启动" type="Function" file="../../decompiled/sources/tb/v0i.java" line="39" prototype="&#09;@Override // tb.x42, tb.s9t&#10;&#09;public void b()"><knowledge id="doc-ta-main-prelaunch" file="knowledge/doc-ta-main-prelaunch.md"/></node><node id="ta-child-prelaunch" name="x42.b：普通子进程预启动" type="Function" file="../../decompiled/sources/tb/x42.java" line="49" prototype="&#09;@Override // tb.s9t&#10;&#09;public void b()"><knowledge id="doc-ta-child-prelaunch" file="knowledge/doc-ta-child-prelaunch.md"/></node><node id="ta-mini-prelaunch" name="xui.b：隔离/GPU 预启动" type="Function" file="../../decompiled/sources/tb/xui.java" line="25" prototype="&#09;@Override // tb.s9t&#10;&#09;public void b()"><knowledge id="doc-ta-mini-prelaunch" file="knowledge/doc-ta-mini-prelaunch.md"/></node><node id="ta-patch-entry" name="x42.f：热修复入口" type="Function" file="../../decompiled/sources/tb/x42.java" line="80" prototype="&#09;public void f()" analysisGraph="ta-hotfix"><knowledge id="doc-ta-patch-entry" file="knowledge/doc-ta-patch-entry.md"/></node><node id="ta-context-flags" name="lq4.a：清 Context 存储标志" type="Function" file="../../decompiled/sources/tb/lq4.java" line="38" prototype="&#09;public static boolean a(Context context)"><knowledge id="doc-ta-context-flags" file="knowledge/doc-ta-context-flags.md"/></node><node id="ta-sp-executor" name="lq4.b：调整 SP 线程池" type="Function" file="../../decompiled/sources/tb/lq4.java" line="18" prototype="&#09;public static void b()"><knowledge id="doc-ta-sp-executor" file="knowledge/doc-ta-sp-executor.md"/></node><node id="ta-sp-cache" name="i1d.b：查系统 SP 缓存" type="Function" file="../../decompiled/sources/tb/i1d.java" line="83" prototype="&#09;public static SharedPreferences b(Context context, String str, int i, a aVar)"><knowledge id="doc-ta-sp-cache" file="knowledge/doc-ta-sp-cache.md"/></node><node id="ta-fast-cache" name="m7l.a：按名称缓存 FastSP" type="Function" file="../../decompiled/sources/tb/m7l.java" line="32" prototype="&#09;public static SharedPreferences a(Context context, String str, int i)"><knowledge id="doc-ta-fast-cache" file="knowledge/doc-ta-fast-cache.md"/></node><node id="ta-fast-factory" name="FastSpFactory.create" type="Function" file="../../decompiled/sources/com/taobao/android/boutique/fastsp/adapter/factory/FastSpFactory.java" line="72" prototype="    public SharedPreferences create(Context context, String str, int i)"><knowledge id="doc-ta-fast-factory" file="knowledge/doc-ta-fast-factory.md"/></node><node id="ta-ip-interface" name="IpChange.ipc$dispatch 接口" type="Function" file="../../decompiled/sources/com/android/alibaba/ip/runtime/IpChange.java" line="7" prototype=""><knowledge id="doc-ta-ip-interface" file="knowledge/doc-ta-ip-interface.md"/></node><node id="ta-patch-load" name="补丁加载：fixBaseFeatureClazz" type="Function" file="../../decompiled/sources/com/android/alibaba/ip/runtime/AbstractPatchesLoaderImpl.java" line="68" prototype="    private boolean fixBaseFeatureClazz(String str)"><knowledge id="doc-ta-patch-load" file="knowledge/doc-ta-patch-load.md"/></node><node id="ta-patch-field" name="反射替换：replaceField" type="Function" file="../../decompiled/sources/com/android/alibaba/ip/runtime/AbstractPatchesLoaderImpl.java" line="156" prototype="    private void replaceField(Class cls, String str, Object obj) throws Exception"><knowledge id="doc-ta-patch-field" file="knowledge/doc-ta-patch-field.md"/></node><node id="mf-app" name="Manifest：application 根声明" type="Declaration" file="../../decompiled/resources/AndroidManifest.xml" line="289" endLine="303" analysisGraph="ta-prelaunch" prototype=""><knowledge id="doc-mf-app" file="knowledge/doc-mf-app.md"/></node><node id="mf-appfactory" name="appComponentFactory：组件实例化兜底" type="Declaration" file="../../decompiled/resources/AndroidManifest.xml" line="303" prototype=""><knowledge id="doc-mf-appfactory" file="knowledge/doc-mf-appfactory.md"/></node><node id="mf-welcome" name="Manifest：Welcome 主 Activity 声明" type="Declaration" file="../../decompiled/resources/AndroidManifest.xml" line="4944" endLine="4960" prototype=""><knowledge id="doc-mf-welcome" file="knowledge/doc-mf-welcome.md"/></node><node id="mf-network" name="Manifest：NetworkService 声明" type="Declaration" file="../../decompiled/resources/AndroidManifest.xml" line="5589" endLine="5595" prototype=""><knowledge id="doc-mf-network" file="knowledge/doc-mf-network.md"/></node><node id="ta-welcome" name="Welcome.onCreate" type="Function" file="../../decompiled/sources/com/taobao/tao/welcome/Welcome.java" line="186" prototype="    @Override // com.taobao.tao.tbmainfragment.SupportActivity, androidx.fragment.app.FragmentActivity, androidx.view.ComponentActivity, androidx.core.app.ComponentActivity, android.app.Activity&#10;    public void onCreate(Bundle bundle)"><knowledge id="doc-ta-welcome" file="knowledge/doc-ta-welcome.md"/></node></entities>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-<graph id="ta-startup" name="TaobaoApplication 启动总览">
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-  <instance node="mf-app" targetGraph="mf-components" targetNode="mf-app">
+    <node id="ta-class" name="TaobaoApplication 类声明" type="Declaration" file="../../decompiled/sources/com/taobao/tao/TaobaoApplication.java" line="46" endLine="531">
+      <knowledge id="doc-ta-class" file="knowledge/doc-ta-class.md"/>
+    </node>
+    <node id="ta-attach" name="attachBaseContext" type="Function" file="../../decompiled/sources/com/taobao/tao/TaobaoApplication.java" line="299" prototype="&#9;@Override // android.content.ContextWrapper&#10;&#9;public void attachBaseContext(Context context)" analysisGraph="ta-attach-flow">
+      <knowledge id="doc-ta-attach" file="knowledge/doc-ta-attach.md"/>
+    </node>
+    <node id="ta-patch-branch" name="attach 的热修复接管分支" type="Code" file="../../decompiled/sources/com/taobao/tao/TaobaoApplication.java" line="301" endLine="305">
+      <knowledge id="doc-ta-patch-branch" file="knowledge/doc-ta-patch-branch.md"/>
+    </node>
+    <node id="ta-process-test" name="主进程 / 非主进程分支" type="Code" file="../../decompiled/sources/com/taobao/tao/TaobaoApplication.java" line="316" endLine="321">
+      <knowledge id="doc-ta-process-test" file="knowledge/doc-ta-process-test.md"/>
+    </node>
+    <node id="ta-sp-preload" name="i1d.c：预取系统 SP" type="Function" file="../../decompiled/sources/tb/i1d.java" line="93" prototype="&#9;public static void c(Context context, a aVar)" analysisGraph="ta-sp">
+      <knowledge id="doc-ta-sp-preload" file="knowledge/doc-ta-sp-preload.md"/>
+    </node>
+    <node id="ta-isolated" name="d51.e：隔离进程检测" type="Function" file="../../decompiled/sources/tb/d51.java" line="84" prototype="&#9;public static boolean e()">
+      <knowledge id="doc-ta-isolated" file="knowledge/doc-ta-isolated.md"/>
+    </node>
+    <node id="ta-install" name="s11.h：安装可用性检查" type="Function" file="../../decompiled/sources/tb/s11.java" line="300" prototype="&#9;public static boolean h(Context context)">
+      <knowledge id="doc-ta-install" file="knowledge/doc-ta-install.md"/>
+    </node>
+    <node id="ta-install-branch" name="隔离 / 安装检查分支" type="Code" file="../../decompiled/sources/com/taobao/tao/TaobaoApplication.java" line="322" endLine="328">
+      <knowledge id="doc-ta-install-branch" file="knowledge/doc-ta-install-branch.md"/>
+    </node>
+    <node id="ta-kill" name="安装失败：killProcess 后返回" type="Code" file="../../decompiled/sources/com/taobao/tao/TaobaoApplication.java" line="325" endLine="327">
+      <knowledge id="doc-ta-kill" file="knowledge/doc-ta-kill.md"/>
+    </node>
+    <node id="ta-fixdoat" name="fixdoat 进程提前返回" type="Code" file="../../decompiled/sources/com/taobao/tao/TaobaoApplication.java" line="329" endLine="331">
+      <knowledge id="doc-ta-fixdoat" file="knowledge/doc-ta-fixdoat.md"/>
+    </node>
+    <node id="ta-prelaunch-call" name="当前线程执行 PreLaunch.run" type="Code" file="../../decompiled/sources/com/taobao/tao/TaobaoApplication.java" line="332">
+      <knowledge id="doc-ta-prelaunch-call" file="knowledge/doc-ta-prelaunch-call.md"/>
+    </node>
+    <node id="ta-isolated-exit" name="PreLaunch 后隔离进程返回" type="Code" file="../../decompiled/sources/com/taobao/tao/TaobaoApplication.java" line="333" endLine="335">
+      <knowledge id="doc-ta-isolated-exit" file="knowledge/doc-ta-isolated-exit.md"/>
+    </node>
+    <node id="ta-memory" name="n1x.a：32 位内存优化" type="Function" file="../../decompiled/sources/tb/n1x.java" line="16" prototype="    public static void a(Application application, HashMap&lt;String, Object&gt; map)">
+      <knowledge id="doc-ta-memory" file="knowledge/doc-ta-memory.md"/>
+    </node>
+    <node id="ta-n1x-switch" name="n1x.d/e/f：读取 MemKeeper 开关" type="Code" file="../../decompiled/sources/tb/n1x.java" line="55" endLine="80">
+      <knowledge id="doc-ta-n1x-switch" file="knowledge/doc-ta-n1x-switch.md"/>
+    </node>
+    <node id="ta-fast-submit" name="提交第二批 FastSP 预加载" type="Code" file="../../decompiled/sources/com/taobao/tao/TaobaoApplication.java" line="347" endLine="350">
+      <knowledge id="doc-ta-fast-submit" file="knowledge/doc-ta-fast-submit.md"/>
+    </node>
+    <node id="ta-fast-runnable" name="TaobaoApplication.c.run：FastSP 预加载" type="Code" file="../../decompiled/sources/com/taobao/tao/TaobaoApplication.java" line="147" endLine="156">
+      <knowledge id="doc-ta-fast-runnable" file="knowledge/doc-ta-fast-runnable.md"/>
+    </node>
+    <node id="ta-bootstrap-build" name="构造并绑定 bootstrap" type="Code" file="../../decompiled/sources/com/taobao/tao/TaobaoApplication.java" line="352" endLine="354">
+      <knowledge id="doc-ta-bootstrap-build" file="knowledge/doc-ta-bootstrap-build.md"/>
+    </node>
+    <node id="ta-gi2" name="gi2 构造：选择代理" type="Function" file="../../decompiled/sources/tb/gi2.java" line="77" prototype="    public gi2(Application application, b8l b8lVar)" analysisGraph="ta-bootstrap">
+      <knowledge id="doc-ta-gi2" file="knowledge/doc-ta-gi2.md"/>
+    </node>
+    <node id="ta-delegate-select" name="va7.b：主分派入口" type="Function" file="../../decompiled/sources/tb/va7.java" line="34" prototype="    public static r41 b(Application application, b8l b8lVar)">
+      <knowledge id="doc-ta-delegate-select" file="knowledge/doc-ta-delegate-select.md"/>
+    </node>
+    <node id="ta-delegate-process" name="va7.g：非主进程分派" type="Function" file="../../decompiled/sources/tb/va7.java" line="87" prototype="    public static r41 g(Context context, b8l b8lVar)">
+      <knowledge id="doc-ta-delegate-process" file="knowledge/doc-ta-delegate-process.md"/>
+    </node>
+    <node id="ta-delegate-normal" name="va7.d：常规 / NG 代理" type="Function" file="../../decompiled/sources/tb/va7.java" line="61" prototype="    public static r41 d(Context context)">
+      <knowledge id="doc-ta-delegate-normal" file="knowledge/doc-ta-delegate-normal.md"/>
+    </node>
+    <node id="ta-privacy" name="b8t.f：绑定隐私代理" type="Function" file="../../decompiled/sources/tb/b8t.java" line="54" prototype="    @Override // tb.r41&#10;    public void f(Application application, b8l b8lVar)">
+      <knowledge id="doc-ta-privacy" file="knowledge/doc-ta-privacy.md"/>
+    </node>
+    <node id="ta-privacy-resume" name="b8t.l：恢复真实代理" type="Function" file="../../decompiled/sources/tb/b8t.java" line="84" prototype="    @Override // tb.igg&#10;    public void l(xhq xhqVar, xq7 xq7Var)">
+      <knowledge id="doc-ta-privacy-resume" file="knowledge/doc-ta-privacy-resume.md"/>
+    </node>
+    <node id="ta-deferred" name="c8t.d：延迟启动绑定" type="Function" file="../../decompiled/sources/tb/c8t.java" line="218" prototype="    public final void d(Application application, b8l b8lVar)">
+      <knowledge id="doc-ta-deferred" file="knowledge/doc-ta-deferred.md"/>
+    </node>
+    <node id="ta-ra" name="ra.a：包装 ActivityThread.mH" type="Function" file="../../decompiled/sources/tb/ra.java" line="61" prototype="    public static boolean a(a aVar)">
+      <knowledge id="doc-ta-ra" file="knowledge/doc-ta-ra.md"/>
+    </node>
+    <node id="ta-default" name="rx6.onCreate：默认空代理" type="Function" file="../../decompiled/sources/tb/rx6.java" line="38" prototype="    @Override // tb.q41&#10;    public void onCreate()">
+      <knowledge id="doc-ta-default" file="knowledge/doc-ta-default.md"/>
+    </node>
+    <node id="ta-tao-e" name="tao.e.e：常规启动调度" type="Function" file="../../decompiled/sources/com/taobao/android/launcher/bootstrap/tao/e.java" line="62" prototype="    @Override // tb.q41&#10;    public void e(Context context)">
+      <knowledge id="doc-ta-tao-e" file="knowledge/doc-ta-tao-e.md"/>
+    </node>
+    <node id="ta-tao-f" name="tao.f.e：NG 启动调度" type="Function" file="../../decompiled/sources/com/taobao/android/launcher/bootstrap/tao/f.java" line="271" prototype="    @Override // tb.q41&#10;    public void e(Context context)">
+      <knowledge id="doc-ta-tao-f" file="knowledge/doc-ta-tao-f.md"/>
+    </node>
+    <node id="ta-sto" name="sto：MessageQueue 同步屏障能力" type="Function" file="../../decompiled/sources/tb/sto.java" line="25" prototype="    public static boolean b()">
+      <knowledge id="doc-ta-sto" file="knowledge/doc-ta-sto.md"/>
+    </node>
+    <node id="ta-queuedwork" name="AsyncSharedPreferences.e：改 QueuedWork" type="Function" file="../../decompiled/sources/com/taobao/android/tbuprofen/adapter/anr/AsyncSharedPreferences.java" line="216" prototype="    public static void e()">
+      <knowledge id="doc-ta-queuedwork" file="knowledge/doc-ta-queuedwork.md"/>
+    </node>
+    <node id="ta-create" name="onCreate" type="Function" file="../../decompiled/sources/com/taobao/tao/TaobaoApplication.java" line="446" prototype="&#9;@Override // com.taobao.android.lifecycle.PanguApplication, android.app.Application&#10;&#9;public void onCreate()" analysisGraph="ta-oncreate">
+      <knowledge id="doc-ta-create" file="knowledge/doc-ta-create.md"/>
+    </node>
+    <node id="ta-parent-create" name="PanguApplication.onCreate" type="Function" file="../../decompiled/sources/com/taobao/android/lifecycle/PanguApplication.java" line="203" prototype="    @Override // android.app.Application&#10;    public void onCreate()">
+      <knowledge id="doc-ta-parent-create" file="knowledge/doc-ta-parent-create.md"/>
+    </node>
+    <node id="ta-create-isolated" name="onCreate 隔离进程返回" type="Code" file="../../decompiled/sources/com/taobao/tao/TaobaoApplication.java" line="453" endLine="456">
+      <knowledge id="doc-ta-create-isolated" file="knowledge/doc-ta-create-isolated.md"/>
+    </node>
+    <node id="ta-bundle" name="initAppBundle" type="Function" file="../../decompiled/sources/com/taobao/tao/TaobaoApplication.java" line="251" prototype="&#9;private void initAppBundle()" analysisGraph="ta-appbundle">
+      <knowledge id="doc-ta-bundle" file="knowledge/doc-ta-bundle.md"/>
+    </node>
+    <node id="ta-d51-f" name="d51.f：同步执行 Runnable" type="Function" file="../../decompiled/sources/tb/d51.java" line="70" prototype="&#9;public static void f(Runnable runnable)">
+      <knowledge id="doc-ta-d51-f" file="knowledge/doc-ta-d51-f.md"/>
+    </node>
+    <node id="ta-bundle-runnable" name="AnonymousClass1.run：构造 Flexa" type="Code" file="../../decompiled/sources/com/taobao/tao/TaobaoApplication.java" line="73" endLine="82">
+      <knowledge id="doc-ta-bundle-runnable" file="knowledge/doc-ta-bundle-runnable.md"/>
+    </node>
+    <node id="ta-flexa-builder-a" name="Flexa.Builder.a：构造 Flexa" type="Function" file="../../decompiled/sources/com/alibaba/flexa/compat/a.java" line="67" prototype="        public a a()">
+      <knowledge id="doc-ta-flexa-builder-a" file="knowledge/doc-ta-flexa-builder-a.md"/>
+    </node>
+    <node id="ta-flexa" name="Flexa 构造初始化" type="Function" file="../../decompiled/sources/com/alibaba/flexa/compat/a.java" line="142" prototype="    public a(Context context, l0c l0cVar, qcq qcqVar, wnc wncVar, jvc jvcVar, boolean z, boolean z2, boolean z3, boolean z4, String str)">
+      <knowledge id="doc-ta-flexa" file="knowledge/doc-ta-flexa.md"/>
+    </node>
+    <node id="ta-bundle-j" name="AppBundle.j：清单与更新监听" type="Function" file="../../decompiled/sources/com/taobao/appbundle/a.java" line="188" prototype="    public final void j(com.alibaba.flexa.compat.a aVar)">
+      <knowledge id="doc-ta-bundle-j" file="knowledge/doc-ta-bundle-j.md"/>
+    </node>
+    <node id="ta-bundle-k" name="AppBundle.k：注入 ClassLoader" type="Function" file="../../decompiled/sources/com/taobao/appbundle/a.java" line="243" prototype="    public final void k()">
+      <knowledge id="doc-ta-bundle-k" file="knowledge/doc-ta-bundle-k.md"/>
+    </node>
+    <node id="ta-inject" name="InjectClassLoader.inject" type="Function" file="../../decompiled/sources/com/taobao/appbundle/runtime/InjectClassLoader.java" line="107" prototype="        public final PathClassLoader inject(ClassLoader originalClassloader, Context appContext) throws Exception">
+      <knowledge id="doc-ta-inject" file="knowledge/doc-ta-inject.md"/>
+    </node>
+    <node id="ta-bootstrap-create" name="gi2.onCreate：代理转发" type="Function" file="../../decompiled/sources/tb/gi2.java" line="59" prototype="    @Override // tb.q41&#10;    public void onCreate()">
+      <knowledge id="doc-ta-bootstrap-create" file="knowledge/doc-ta-bootstrap-create.md"/>
+    </node>
+    <node id="ta-deferred-create" name="c8t.onCreate：延迟空闲观察" type="Function" file="../../decompiled/sources/tb/c8t.java" line="173" prototype="    @Override // tb.q41&#10;    public void onCreate()">
+      <knowledge id="doc-ta-deferred-create" file="knowledge/doc-ta-deferred-create.md"/>
+    </node>
+    <node id="ta-idle" name="jc.k：注册 IdleHandler" type="Function" file="../../decompiled/sources/tb/jc.java" line="221" prototype="    public static void k()">
+      <knowledge id="doc-ta-idle" file="knowledge/doc-ta-idle.md"/>
+    </node>
+    <node id="ta-tao-create" name="tao.e.onCreate：通知调度器" type="Function" file="../../decompiled/sources/com/taobao/android/launcher/bootstrap/tao/e.java" line="126" prototype="    @Override // tb.q41&#10;    public void onCreate()">
+      <knowledge id="doc-ta-tao-create" file="knowledge/doc-ta-tao-create.md"/>
+    </node>
+    <node id="ta-privacy-oncreate" name="b8t.onCreate：空分支" type="Function" file="../../decompiled/sources/tb/b8t.java" line="112" prototype="    @Override // tb.q41&#10;    public void onCreate()">
+      <knowledge id="doc-ta-privacy-oncreate" file="knowledge/doc-ta-privacy-oncreate.md"/>
+    </node>
+    <node id="ta-tao-f-oncreate" name="tao.f.onCreate：1024 位分支" type="Function" file="../../decompiled/sources/com/taobao/android/launcher/bootstrap/tao/f.java" line="357" prototype="    @Override // tb.q41&#10;    public void onCreate()">
+      <knowledge id="doc-ta-tao-f-oncreate" file="knowledge/doc-ta-tao-f-oncreate.md"/>
+    </node>
+    <node id="ta-prelaunch-select" name="s9t.a：选择预启动实现" type="Function" file="../../decompiled/sources/tb/s9t.java" line="31" prototype="&#9;public static s9t a(Application application, String str, String str2, boolean z)" analysisGraph="ta-prelaunch">
+      <knowledge id="doc-ta-prelaunch-select" file="knowledge/doc-ta-prelaunch-select.md"/>
+    </node>
+    <node id="ta-prelaunch-run" name="s9t.run：先 c 再 b" type="Function" file="../../decompiled/sources/tb/s9t.java" line="73" prototype="&#9;@Override // java.lang.Runnable&#10;&#9;public void run()">
+      <knowledge id="doc-ta-prelaunch-run" file="knowledge/doc-ta-prelaunch-run.md"/>
+    </node>
+    <node id="ta-prelaunch-crash" name="s9t.c：共同崩溃初始化" type="Function" file="../../decompiled/sources/tb/s9t.java" line="43" prototype="&#9;private void c()">
+      <knowledge id="doc-ta-prelaunch-crash" file="knowledge/doc-ta-prelaunch-crash.md"/>
+    </node>
+    <node id="ta-main-prelaunch" name="v0i.b：主进程预启动" type="Function" file="../../decompiled/sources/tb/v0i.java" line="39" prototype="&#9;@Override // tb.x42, tb.s9t&#10;&#9;public void b()">
+      <knowledge id="doc-ta-main-prelaunch" file="knowledge/doc-ta-main-prelaunch.md"/>
+    </node>
+    <node id="ta-child-prelaunch" name="x42.b：普通子进程预启动" type="Function" file="../../decompiled/sources/tb/x42.java" line="49" prototype="&#9;@Override // tb.s9t&#10;&#9;public void b()">
+      <knowledge id="doc-ta-child-prelaunch" file="knowledge/doc-ta-child-prelaunch.md"/>
+    </node>
+    <node id="ta-mini-prelaunch" name="xui.b：隔离/GPU 预启动" type="Function" file="../../decompiled/sources/tb/xui.java" line="25" prototype="&#9;@Override // tb.s9t&#10;&#9;public void b()">
+      <knowledge id="doc-ta-mini-prelaunch" file="knowledge/doc-ta-mini-prelaunch.md"/>
+    </node>
+    <node id="ta-patch-entry" name="x42.f：热修复入口" type="Function" file="../../decompiled/sources/tb/x42.java" line="80" prototype="&#9;public void f()" analysisGraph="ta-hotfix">
+      <knowledge id="doc-ta-patch-entry" file="knowledge/doc-ta-patch-entry.md"/>
+    </node>
+    <node id="ta-context-flags" name="lq4.a：清 Context 存储标志" type="Function" file="../../decompiled/sources/tb/lq4.java" line="38" prototype="&#9;public static boolean a(Context context)">
+      <knowledge id="doc-ta-context-flags" file="knowledge/doc-ta-context-flags.md"/>
+    </node>
+    <node id="ta-sp-executor" name="lq4.b：调整 SP 线程池" type="Function" file="../../decompiled/sources/tb/lq4.java" line="18" prototype="&#9;public static void b()">
+      <knowledge id="doc-ta-sp-executor" file="knowledge/doc-ta-sp-executor.md"/>
+    </node>
+    <node id="ta-sp-cache" name="i1d.b：查系统 SP 缓存" type="Function" file="../../decompiled/sources/tb/i1d.java" line="83" prototype="&#9;public static SharedPreferences b(Context context, String str, int i, a aVar)">
+      <knowledge id="doc-ta-sp-cache" file="knowledge/doc-ta-sp-cache.md"/>
+    </node>
+    <node id="ta-fast-cache" name="m7l.a：按名称缓存 FastSP" type="Function" file="../../decompiled/sources/tb/m7l.java" line="32" prototype="&#9;public static SharedPreferences a(Context context, String str, int i)">
+      <knowledge id="doc-ta-fast-cache" file="knowledge/doc-ta-fast-cache.md"/>
+    </node>
+    <node id="ta-fast-factory" name="FastSpFactory.create" type="Function" file="../../decompiled/sources/com/taobao/android/boutique/fastsp/adapter/factory/FastSpFactory.java" line="72" prototype="    public SharedPreferences create(Context context, String str, int i)">
+      <knowledge id="doc-ta-fast-factory" file="knowledge/doc-ta-fast-factory.md"/>
+    </node>
+    <node id="ta-xs80" name="xs80 构造：回退到系统 SP" type="Function" file="../../decompiled/sources/tb/xs80.java" line="153" prototype="    public xs80(String str, Context context, int i, File file, File file2)">
+      <knowledge id="doc-ta-xs80" file="knowledge/doc-ta-xs80.md"/>
+    </node>
+    <node id="ta-ip-interface" name="IpChange.ipc$dispatch 接口" type="Function" file="../../decompiled/sources/com/android/alibaba/ip/runtime/IpChange.java" line="6" prototype="Object ipc$dispatch(String str, Object[] objArr);">
+      <knowledge id="doc-ta-ip-interface" file="knowledge/doc-ta-ip-interface.md"/>
+    </node>
+    <node id="ta-patch-load" name="补丁加载：fixBaseFeatureClazz" type="Function" file="../../decompiled/sources/com/android/alibaba/ip/runtime/AbstractPatchesLoaderImpl.java" line="68" prototype="    private boolean fixBaseFeatureClazz(String str)">
+      <knowledge id="doc-ta-patch-load" file="knowledge/doc-ta-patch-load.md"/>
+    </node>
+    <node id="ta-patch-field" name="反射替换：replaceField" type="Function" file="../../decompiled/sources/com/android/alibaba/ip/runtime/AbstractPatchesLoaderImpl.java" line="156" prototype="    private void replaceField(Class cls, String str, Object obj) throws Exception">
+      <knowledge id="doc-ta-patch-field" file="knowledge/doc-ta-patch-field.md"/>
+    </node>
+    <node id="mf-app" name="Manifest：application 根声明" type="Declaration" file="../../decompiled/resources/AndroidManifest.xml" line="289" endLine="303" analysisGraph="mf-components">
+      <knowledge id="doc-mf-app" file="knowledge/doc-mf-app.md"/>
+    </node>
+    <node id="mf-appfactory" name="appComponentFactory：组件实例化兜底" type="Declaration" file="../../decompiled/resources/AndroidManifest.xml" line="303">
+      <knowledge id="doc-mf-appfactory" file="knowledge/doc-mf-appfactory.md"/>
+    </node>
+    <node id="mf-welcome" name="Manifest：Welcome 主 Activity 声明" type="Declaration" file="../../decompiled/resources/AndroidManifest.xml" line="4944" endLine="4960">
+      <knowledge id="doc-mf-welcome" file="knowledge/doc-mf-welcome.md"/>
+    </node>
+    <node id="mf-network" name="Manifest：NetworkService 声明" type="Declaration" file="../../decompiled/resources/AndroidManifest.xml" line="5589" endLine="5595">
+      <knowledge id="doc-mf-network" file="knowledge/doc-mf-network.md"/>
+    </node>
+    <node id="ta-welcome" name="Welcome.onCreate" type="Function" file="../../decompiled/sources/com/taobao/tao/welcome/Welcome.java" line="186" prototype="    @Override // com.taobao.tao.tbmainfragment.SupportActivity, androidx.fragment.app.FragmentActivity, androidx.view.ComponentActivity, androidx.core.app.ComponentActivity, android.app.Activity&#10;    public void onCreate(Bundle bundle)">
+      <knowledge id="doc-ta-welcome" file="knowledge/doc-ta-welcome.md"/>
+    </node>
+  </entities>
+  <graph id="ta-startup" name="TaobaoApplication 启动总览">
+    <instance node="mf-app" targetGraph="mf-components" targetNode="mf-app">
       <position x="40" y="40"/>
-    </instance><instance node="ta-class">
+    </instance>
+    <instance node="ta-class">
       <position x="340" y="40"/>
-    </instance><instance node="ta-attach" targetGraph="ta-attach-flow" targetNode="ta-attach">
-      <position x="590" y="-217"/>
-    </instance><instance node="ta-process-test">
-      <position x="696" y="54"/>
-    </instance><instance node="ta-sp-preload" targetGraph="ta-sp" targetNode="ta-sp-preload">
-      <position x="1038" y="199"/>
-    </instance><instance node="ta-isolated">
+    </instance>
+    <instance node="ta-attach" targetGraph="ta-attach-flow" targetNode="ta-attach">
+      <position x="640" y="40"/>
+    </instance>
+    <instance node="ta-process-test">
+      <position x="640" y="240"/>
+    </instance>
+    <instance node="ta-sp-preload" targetGraph="ta-sp" targetNode="ta-sp-preload">
+      <position x="940" y="240"/>
+    </instance>
+    <instance node="ta-isolated">
       <position x="940" y="440"/>
-    </instance><instance node="ta-prelaunch-call">
-      <position x="1208" y="339"/>
-    </instance><instance node="ta-prelaunch-select" targetGraph="ta-prelaunch" targetNode="ta-prelaunch-select">
-      <position x="1496" y="183"/>
-    </instance><instance node="ta-bootstrap-build" targetGraph="ta-bootstrap" targetNode="ta-gi2">
-      <position x="1582" y="349"/>
-    </instance><instance node="ta-create" targetGraph="ta-oncreate" targetNode="ta-create">
-      <position x="1800" y="-32"/>
-    </instance><instance node="ta-parent-create">
-      <position x="2136" y="-61"/>
-    </instance><instance node="ta-create-isolated">
-      <position x="2088" y="35"/>
-    </instance><instance node="ta-bundle" targetGraph="ta-appbundle" targetNode="ta-flexa">
+    </instance>
+    <instance node="ta-prelaunch-call">
+      <position x="1240" y="340"/>
+    </instance>
+    <instance node="ta-prelaunch-select" targetGraph="ta-prelaunch" targetNode="ta-prelaunch-select">
+      <position x="1540" y="340"/>
+    </instance>
+    <instance node="ta-bootstrap-build" targetGraph="ta-bootstrap" targetNode="ta-gi2">
+      <position x="1540" y="40"/>
+    </instance>
+    <instance node="ta-create" targetGraph="ta-oncreate" targetNode="ta-create">
+      <position x="1840" y="40"/>
+    </instance>
+    <instance node="ta-parent-create">
+      <position x="2140" y="40"/>
+    </instance>
+    <instance node="ta-create-isolated">
+      <position x="2140" y="240"/>
+    </instance>
+    <instance node="ta-bundle">
       <position x="2440" y="40"/>
-    </instance><instance node="ta-flexa">
-      <position x="2740" y="40"/>
-    </instance><instance node="ta-bootstrap-create">
-      <position x="2280" y="275"/>
-    </instance><instance node="ta-welcome">
+    </instance>
+    <instance node="ta-d51-f">
+      <position x="2440" y="240"/>
+    </instance>
+    <instance node="ta-bundle-runnable">
+      <position x="2740" y="240"/>
+    </instance>
+    <instance node="ta-flexa-builder-a">
+      <position x="3040" y="240"/>
+    </instance>
+    <instance node="ta-flexa">
+      <position x="3340" y="240"/>
+    </instance>
+    <instance node="ta-bootstrap-create">
+      <position x="2440" y="440"/>
+    </instance>
+    <instance node="ta-welcome">
       <position x="340" y="240"/>
-    </instance><edge id="startup-decl-app" from="mf-app" to="ta-class" type="Declaration"/><edge id="startup-decl-welcome" from="mf-app" to="ta-welcome" type="Declaration"/><edge id="startup-class-attach" from="ta-class" to="ta-attach" type="Trace"/><edge id="startup-attach-process" from="ta-attach" to="ta-process-test" type="Trace"/><edge id="startup-main-sp" from="ta-process-test" to="ta-sp-preload" type="Jump" condition="TextUtils.equals(sProcessName, sPackageName)" when="true"/><edge id="startup-nonmain-isolated" from="ta-process-test" to="ta-isolated" type="Jump" condition="TextUtils.equals(sProcessName, sPackageName)" when="false"/><edge id="startup-sp-prelaunch" from="ta-sp-preload" to="ta-prelaunch-call" type="Trace"/><edge id="startup-isolated-prelaunch" from="ta-isolated" to="ta-prelaunch-call" type="Trace"/><edge id="startup-prelaunch-select" from="ta-prelaunch-call" to="ta-prelaunch-select" type="Call"/><edge id="startup-prelaunch-build" from="ta-prelaunch-call" to="ta-bootstrap-build" type="Trace"/><edge id="startup-attach-create" from="ta-attach" to="ta-create" type="Trace"/><edge id="startup-build-create" from="ta-bootstrap-build" to="ta-create" type="Trace"/><edge id="startup-build-bootstrap" from="ta-bootstrap-build" to="ta-bootstrap-create" type="DataFlow"/><edge id="startup-create-parent" from="ta-create" to="ta-parent-create" type="Call"/><edge id="startup-create-isolated" from="ta-create" to="ta-create-isolated" type="Jump" condition="this.isIsolatedProcess" when="true"/><edge id="startup-create-bundle" from="ta-create" to="ta-bundle" type="Call" condition="!this.isIsolatedProcess" when="true"/><edge id="startup-create-bootstrap" from="ta-create" to="ta-bootstrap-create" type="Call" condition="this.bootstrap != null" when="true"/><edge id="startup-bundle-flexa" from="ta-bundle" to="ta-flexa" type="Call" condition="isMainProcess()" when="true"/></graph><graph id="ta-attach-flow" name="attachBaseContext · 进程分类与安装检查">
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-  <instance node="ta-attach">
+    </instance>
+    <edge id="startup-decl-app" from="mf-app" to="ta-class" type="Declaration"/>
+    <edge id="startup-decl-welcome" from="mf-app" to="ta-welcome" type="Declaration"/>
+    <edge id="startup-class-attach" from="ta-class" to="ta-attach" type="Trace"/>
+    <edge id="startup-attach-process" from="ta-attach" to="ta-process-test" type="Trace"/>
+    <edge id="startup-main-sp" from="ta-process-test" to="ta-sp-preload" type="Jump" condition="TextUtils.equals(sProcessName, sPackageName)" when="true"/>
+    <edge id="startup-nonmain-isolated" from="ta-process-test" to="ta-isolated" type="Jump" condition="TextUtils.equals(sProcessName, sPackageName)" when="false"/>
+    <edge id="startup-sp-prelaunch" from="ta-sp-preload" to="ta-prelaunch-call" type="Trace"/>
+    <edge id="startup-isolated-prelaunch" from="ta-isolated" to="ta-prelaunch-call" type="Trace"/>
+    <edge id="startup-prelaunch-select" from="ta-prelaunch-call" to="ta-prelaunch-select" type="Call"/>
+    <edge id="startup-prelaunch-build" from="ta-prelaunch-call" to="ta-bootstrap-build" type="Trace"/>
+    <edge id="startup-attach-create" from="ta-attach" to="ta-create" type="Trace"/>
+    <edge id="startup-build-create" from="ta-bootstrap-build" to="ta-create" type="Trace"/>
+    <edge id="startup-build-bootstrap" from="ta-bootstrap-build" to="ta-bootstrap-create" type="DataFlow"/>
+    <edge id="startup-create-parent" from="ta-create" to="ta-parent-create" type="Call"/>
+    <edge id="startup-create-isolated" from="ta-create" to="ta-create-isolated" type="Jump" condition="this.isIsolatedProcess" when="true"/>
+    <edge id="startup-create-bundle" from="ta-create" to="ta-bundle" type="Call" condition="!this.isIsolatedProcess" when="true"/>
+    <edge id="startup-create-bootstrap" from="ta-create" to="ta-bootstrap-create" type="动态分派" condition="this.bootstrap != null" when="true"/>
+    <edge id="startup-bundle-d51f" from="ta-bundle" to="ta-d51-f" type="Call" condition="isMainProcess()" when="true"/>
+    <edge id="startup-d51f-runnable" from="ta-d51-f" to="ta-bundle-runnable" type="动态分派" condition="!($ipChange instanceof IpChange)" when="true"/>
+    <edge id="startup-runnable-builder" from="ta-bundle-runnable" to="ta-flexa-builder-a" type="Call" condition="!($ipChange instanceof IpChange)" when="true"/>
+    <edge id="startup-builder-flexa" from="ta-flexa-builder-a" to="ta-flexa" type="Call" condition="!($ipChange instanceof IpChange)" when="true"/>
+  </graph>
+  <graph id="ta-attach-flow" name="attachBaseContext · 进程分类与安装检查">
+    <instance node="ta-attach">
       <position x="40" y="40"/>
-    </instance><instance node="ta-patch-branch">
+    </instance>
+    <instance node="ta-patch-branch">
       <position x="40" y="240"/>
-    </instance><instance node="ta-process-test">
+    </instance>
+    <instance node="ta-process-test">
       <position x="340" y="40"/>
-    </instance><instance node="ta-sp-preload" targetGraph="ta-sp" targetNode="ta-sp-preload">
-      <position x="686" y="-73"/>
-    </instance><instance node="ta-isolated">
+    </instance>
+    <instance node="ta-sp-preload" targetGraph="ta-sp" targetNode="ta-sp-preload">
+      <position x="640" y="40"/>
+    </instance>
+    <instance node="ta-isolated">
       <position x="640" y="240"/>
-    </instance><instance node="ta-install-branch">
-      <position x="888" y="-38"/>
-    </instance><instance node="ta-install">
-      <position x="940" y="240"/>
-    </instance><instance node="ta-kill">
-      <position x="1240" y="40"/>
-    </instance><instance node="ta-fixdoat">
-      <position x="899" y="530"/>
-    </instance><instance node="ta-prelaunch-call">
-      <position x="1240" y="240"/>
-    </instance><instance node="ta-isolated-exit">
-      <position x="1208" y="493"/>
-    </instance><instance node="ta-memory">
-      <position x="1582" y="275"/>
-    </instance><instance node="ta-fast-submit">
-      <position x="1838" y="35"/>
-    </instance><instance node="ta-bootstrap-build" targetGraph="ta-bootstrap" targetNode="ta-gi2">
-      <position x="2397" y="205"/>
-    </instance><edge id="attach-attach-patch" from="ta-attach" to="ta-patch-branch" type="Trace"/><edge id="attach-patch-dispatch" from="ta-patch-branch" to="ta-attach" type="Jump" condition="$ipChange instanceof IpChange" when="true"/><edge id="attach-patch-normal" from="ta-patch-branch" to="ta-process-test" type="Jump" condition="$ipChange instanceof IpChange" when="false"/><edge id="attach-main-sp" from="ta-process-test" to="ta-sp-preload" type="Jump" condition="TextUtils.equals(sProcessName, sPackageName)" when="true"/><edge id="attach-nonmain-isolated" from="ta-process-test" to="ta-isolated" type="Jump" condition="TextUtils.equals(sProcessName, sPackageName)" when="false"/><edge id="attach-sp-install" from="ta-sp-preload" to="ta-install-branch" type="Trace"/><edge id="attach-isolated-install" from="ta-isolated" to="ta-install-branch" type="Trace"/><edge id="attach-install-check" from="ta-install-branch" to="ta-install" type="Call" condition="!this.isIsolatedProcess" when="true"/><edge id="attach-kill" from="ta-install-branch" to="ta-kill" type="Jump" condition="!this.isIsolatedProcess &amp;&amp; !s11.h(context)" when="true"/><edge id="attach-install-fixdoat" from="ta-install-branch" to="ta-fixdoat" type="Trace" condition="!this.isIsolatedProcess &amp;&amp; s11.h(context)" when="true"/><edge id="attach-isolated-fixdoat" from="ta-install-branch" to="ta-fixdoat" type="Trace" condition="this.isIsolatedProcess" when="true"/><edge id="attach-kill-return" from="ta-kill" to="ta-attach" type="Jump"/><edge id="attach-fixdoat-return" from="ta-fixdoat" to="ta-attach" type="Jump" condition="d51.d(sProcessName)" when="true"/><edge id="attach-fixdoat-prelaunch" from="ta-fixdoat" to="ta-prelaunch-call" type="Trace" condition="!d51.d(sProcessName)" when="true"/><edge id="attach-prelaunch-isolated-exit" from="ta-prelaunch-call" to="ta-isolated-exit" type="Jump" condition="this.isIsolatedProcess" when="true"/><edge id="attach-isolated-exit-return" from="ta-isolated-exit" to="ta-attach" type="Jump"/><edge id="attach-prelaunch-memory" from="ta-prelaunch-call" to="ta-memory" type="Trace" condition="!this.isIsolatedProcess &amp;&amp; isMainProcess()" when="true"/><edge id="attach-memory-fast" from="ta-memory" to="ta-fast-submit" type="Trace"/><edge id="attach-fast-build" from="ta-fast-submit" to="ta-bootstrap-build" type="Trace"/><edge id="attach-prelaunch-build" from="ta-prelaunch-call" to="ta-bootstrap-build" type="Trace" condition="!this.isIsolatedProcess &amp;&amp; !isMainProcess()" when="true"/><edge id="attach-build-return" from="ta-bootstrap-build" to="ta-attach" type="Jump"/></graph><graph id="ta-prelaunch" name="PreLaunch · 崩溃初始化与进程分派">
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-  <instance node="ta-prelaunch-select">
-      <position x="40" y="40"/>
-    </instance><instance node="ta-prelaunch-run">
-      <position x="340" y="40"/>
-    </instance><instance node="ta-prelaunch-crash">
-      <position x="504" y="-93"/>
-    </instance><instance node="ta-main-prelaunch">
-      <position x="701" y="39"/>
-    </instance><instance node="ta-child-prelaunch">
-      <position x="685" y="275"/>
-    </instance><instance node="ta-mini-prelaunch">
-      <position x="640" y="440"/>
-    </instance><instance node="ta-patch-entry" targetGraph="ta-hotfix" targetNode="ta-patch-load">
-      <position x="1016" y="23"/>
-    </instance><instance node="ta-queuedwork" targetGraph="ta-sp" targetNode="ta-queuedwork">
-      <position x="920" y="237"/>
-    </instance><edge id="pre-select-run" from="ta-prelaunch-select" to="ta-prelaunch-run" type="Trace"/><edge id="pre-run-crash" from="ta-prelaunch-run" to="ta-prelaunch-crash" type="Call"/><edge id="pre-run-main" from="ta-prelaunch-run" to="ta-main-prelaunch" type="动态分派" condition="!str2.startsWith(&quot;:gpu_process&quot;) &amp;&amp; !z &amp;&amp; TextUtils.equals(str, str2)" when="true"/><edge id="pre-run-child" from="ta-prelaunch-run" to="ta-child-prelaunch" type="动态分派" condition="!str2.startsWith(&quot;:gpu_process&quot;) &amp;&amp; !z &amp;&amp; !TextUtils.equals(str, str2)" when="true"/><edge id="pre-run-mini" from="ta-prelaunch-run" to="ta-mini-prelaunch" type="动态分派" condition="str2.startsWith(&quot;:gpu_process&quot;) || z" when="true"/><edge id="pre-main-patch" from="ta-main-prelaunch" to="ta-patch-entry" type="Call"/><edge id="pre-child-patch" from="ta-child-prelaunch" to="ta-patch-entry" type="Call"/><edge id="pre-main-queuedwork" from="ta-main-prelaunch" to="ta-queuedwork" type="Trace"/><edge id="pre-child-queuedwork" from="ta-child-prelaunch" to="ta-queuedwork" type="Trace"/></graph><graph id="ta-sp" name="SharedPreferences · 预取、FastSP 与 QueuedWork">
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-  <instance node="ta-sp-preload">
-      <position x="40" y="40"/>
-    </instance><instance node="ta-context-flags">
-      <position x="340" y="40"/>
-    </instance><instance node="ta-sp-executor">
-      <position x="340" y="240"/>
-    </instance><instance node="ta-sp-cache">
+    </instance>
+    <instance node="ta-install-branch">
       <position x="940" y="40"/>
-    </instance><instance node="ta-memory">
-      <position x="40" y="440"/>
-    </instance><instance node="ta-fast-cache">
-      <position x="340" y="440"/>
-    </instance><instance node="ta-fast-factory">
-      <position x="640" y="440"/>
-    </instance><instance node="ta-fast-submit">
-      <position x="40" y="640"/>
-    </instance><instance node="ta-queuedwork">
+    </instance>
+    <instance node="ta-install">
+      <position x="940" y="240"/>
+    </instance>
+    <instance node="ta-kill">
+      <position x="1240" y="40"/>
+    </instance>
+    <instance node="ta-fixdoat">
       <position x="940" y="440"/>
-    </instance><edge id="sp-preload-context" from="ta-sp-preload" to="ta-context-flags" type="Call"/><edge id="sp-preload-executor" from="ta-sp-preload" to="ta-sp-executor" type="Call"/><edge id="sp-preload-cache" from="ta-sp-preload" to="ta-sp-cache" type="DataFlow"/><edge id="sp-memory-fastcache" from="ta-memory" to="ta-fast-cache" type="Call" condition="m7l.a(&quot;MemKeeper&quot;)" when="true"/><edge id="sp-submit-fastcache" from="ta-fast-submit" to="ta-fast-cache" type="Trace"/><edge id="sp-fastcache-factory" from="ta-fast-cache" to="ta-fast-factory" type="Call" condition="缓存未命中" when="true"/><edge id="sp-factory-cache" from="ta-fast-factory" to="ta-sp-cache" type="Call" condition="xs80 且系统 SP 缓存未命中" when="true"/><edge id="sp-queuedwork-cache" from="ta-queuedwork" to="ta-sp-cache" type="Trace"/></graph><graph id="ta-bootstrap" name="bootstrap · 代理选择与延迟启动">
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-  <instance node="ta-gi2">
-      <position x="40" y="40"/>
-    </instance><instance node="ta-delegate-select">
-      <position x="340" y="40"/>
-    </instance><instance node="ta-delegate-process">
-      <position x="640" y="40"/>
-    </instance><instance node="ta-privacy">
-      <position x="640" y="240"/>
-    </instance><instance node="ta-privacy-resume">
-      <position x="940" y="240"/>
-    </instance><instance node="ta-delegate-normal">
-      <position x="940" y="40"/>
-    </instance><instance node="ta-deferred">
-      <position x="1240" y="40"/>
-    </instance><instance node="ta-default">
-      <position x="640" y="440"/>
-    </instance><instance node="ta-tao-e">
+    </instance>
+    <instance node="ta-prelaunch-call">
       <position x="1240" y="240"/>
-    </instance><instance node="ta-tao-f">
+    </instance>
+    <instance node="ta-isolated-exit">
       <position x="1240" y="440"/>
-    </instance><instance node="ta-ra">
-      <position x="340" y="240"/>
-    </instance><instance node="ta-sto">
-      <position x="940" y="600"/>
-    </instance><edge id="boot-gi2-select" from="ta-gi2" to="ta-delegate-select" type="Call" condition="b.compareAndSet(false, true)" when="true"/><edge id="boot-gi2-default" from="ta-gi2" to="ta-default" type="代理选择" condition="b.compareAndSet(false, true)" when="false"/><edge id="boot-select-process" from="ta-delegate-select" to="ta-delegate-process" type="Call"/><edge id="boot-select-privacy" from="ta-delegate-select" to="ta-privacy" type="代理选择" condition="r41VarG == null &amp;&amp; !b2n.e(application)" when="true"/><edge id="boot-select-normal" from="ta-delegate-select" to="ta-delegate-normal" type="Call" condition="r41VarG == null &amp;&amp; b2n.e(application) &amp;&amp; !va7.f(application)" when="true"/><edge id="boot-select-deferred" from="ta-delegate-select" to="ta-deferred" type="代理选择" condition="r41VarG == null &amp;&amp; b2n.e(application) &amp;&amp; va7.f(application)" when="true"/><edge id="boot-process-deferred" from="ta-delegate-process" to="ta-deferred" type="代理选择" condition="!TextUtils.equals(b8lVar.f15072a, b8lVar.b)" when="true"/><edge id="boot-privacy-ra" from="ta-privacy" to="ta-ra" type="Trace"/><edge id="boot-privacy-resume" from="ta-privacy" to="ta-privacy-resume" type="后续事件"/><edge id="boot-resume-normal" from="ta-privacy-resume" to="ta-delegate-normal" type="Call"/><edge id="boot-deferred-ra" from="ta-deferred" to="ta-ra" type="Trace"/><edge id="boot-deferred-normal" from="ta-deferred" to="ta-delegate-normal" type="后续启动请求"/><edge id="boot-normal-tao-e" from="ta-delegate-normal" to="ta-tao-e" type="代理选择" condition="!BootstrapMode.p() || !va7.a(context)" when="true"/><edge id="boot-normal-tao-f" from="ta-delegate-normal" to="ta-tao-f" type="代理选择" condition="BootstrapMode.p() &amp;&amp; va7.a(context)" when="true"/><edge id="boot-normal-sto" from="ta-delegate-normal" to="ta-sto" type="Trace"/><edge id="boot-tao-f-sto" from="ta-tao-f" to="ta-sto" type="DataFlow"/></graph><graph id="ta-oncreate" name="onCreate · 父类、AppBundle 与代理通知">
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-  <instance node="ta-create">
-      <position x="40" y="40"/>
-    </instance><instance node="ta-parent-create">
-      <position x="340" y="40"/>
-    </instance><instance node="ta-create-isolated">
-      <position x="340" y="240"/>
-    </instance><instance node="ta-bundle" targetGraph="ta-appbundle" targetNode="ta-flexa">
-      <position x="640" y="40"/>
-    </instance><instance node="ta-bootstrap-create" targetGraph="ta-bootstrap" targetNode="ta-gi2">
-      <position x="940" y="40"/>
-    </instance><instance node="ta-deferred-create">
-      <position x="1240" y="240"/>
-    </instance><instance node="ta-idle">
+    </instance>
+    <instance node="ta-memory">
       <position x="1540" y="240"/>
-    </instance><instance node="ta-tao-create">
-      <position x="1240" y="40"/>
-    </instance><instance node="ta-privacy-oncreate">
-      <position x="1240" y="440"/>
-    </instance><instance node="ta-tao-f-oncreate">
-      <position x="1240" y="600"/>
-    </instance><instance node="ta-default">
-      <position x="1240" y="760"/>
-    </instance><edge id="oc-create-parent" from="ta-create" to="ta-parent-create" type="Call"/><edge id="oc-create-isolated" from="ta-create" to="ta-create-isolated" type="Jump" condition="this.isIsolatedProcess" when="true"/><edge id="oc-create-bundle" from="ta-create" to="ta-bundle" type="Call" condition="!this.isIsolatedProcess" when="true"/><edge id="oc-create-bootstrap" from="ta-create" to="ta-bootstrap-create" type="Call" condition="this.bootstrap != null" when="true"/><edge id="oc-isolated-return" from="ta-create-isolated" to="ta-create" type="Jump"/><edge id="oc-bootstrap-deferred" from="ta-bootstrap-create" to="ta-deferred-create" type="动态分派"/><edge id="oc-bootstrap-tao-e" from="ta-bootstrap-create" to="ta-tao-create" type="动态分派"/><edge id="oc-bootstrap-privacy" from="ta-bootstrap-create" to="ta-privacy-oncreate" type="动态分派"/><edge id="oc-bootstrap-tao-f" from="ta-bootstrap-create" to="ta-tao-f-oncreate" type="动态分派"/><edge id="oc-bootstrap-default" from="ta-bootstrap-create" to="ta-default" type="动态分派"/><edge id="oc-deferred-idle-sub" from="ta-deferred-create" to="ta-idle" type="Call" condition="!this.g" when="true"/><edge id="oc-deferred-idle-msg" from="ta-deferred-create" to="ta-idle" type="后续事件" condition="消息 100 到达" when="true"/></graph><graph id="ta-appbundle" name="AppBundle · Flexa 与 ClassLoader">
-    
-    
-    
-    
-    
-    
-    
-    
-    
-  <instance node="ta-bundle">
+    </instance>
+    <instance node="ta-fast-submit">
+      <position x="1840" y="240"/>
+    </instance>
+    <instance node="ta-bootstrap-build" targetGraph="ta-bootstrap" targetNode="ta-gi2">
+      <position x="2140" y="240"/>
+    </instance>
+    <edge id="attach-attach-patch" from="ta-attach" to="ta-patch-branch" type="Trace"/>
+    <edge id="attach-patch-dispatch" from="ta-patch-branch" to="ta-attach" type="Jump" condition="$ipChange instanceof IpChange" when="true"/>
+    <edge id="attach-patch-normal" from="ta-patch-branch" to="ta-process-test" type="Jump" condition="$ipChange instanceof IpChange" when="false"/>
+    <edge id="attach-main-sp" from="ta-process-test" to="ta-sp-preload" type="Jump" condition="TextUtils.equals(sProcessName, sPackageName)" when="true"/>
+    <edge id="attach-nonmain-isolated" from="ta-process-test" to="ta-isolated" type="Jump" condition="TextUtils.equals(sProcessName, sPackageName)" when="false"/>
+    <edge id="attach-sp-install" from="ta-sp-preload" to="ta-install-branch" type="Trace"/>
+    <edge id="attach-isolated-install" from="ta-isolated" to="ta-install-branch" type="Trace"/>
+    <edge id="attach-install-check" from="ta-install-branch" to="ta-install" type="Call" condition="!this.isIsolatedProcess" when="true"/>
+    <edge id="attach-kill" from="ta-install-branch" to="ta-kill" type="Jump" condition="!this.isIsolatedProcess &amp;&amp; !s11.h(context)" when="true"/>
+    <edge id="attach-install-fixdoat" from="ta-install-branch" to="ta-fixdoat" type="Trace" condition="!this.isIsolatedProcess &amp;&amp; s11.h(context)" when="true"/>
+    <edge id="attach-isolated-fixdoat" from="ta-install-branch" to="ta-fixdoat" type="Trace" condition="this.isIsolatedProcess" when="true"/>
+    <edge id="attach-kill-return" from="ta-kill" to="ta-attach" type="Jump"/>
+    <edge id="attach-fixdoat-return" from="ta-fixdoat" to="ta-attach" type="Jump" condition="d51.d(sProcessName)" when="true"/>
+    <edge id="attach-fixdoat-prelaunch" from="ta-fixdoat" to="ta-prelaunch-call" type="Trace" condition="!d51.d(sProcessName)" when="true"/>
+    <edge id="attach-prelaunch-isolated-exit" from="ta-prelaunch-call" to="ta-isolated-exit" type="Jump" condition="this.isIsolatedProcess" when="true"/>
+    <edge id="attach-isolated-exit-return" from="ta-isolated-exit" to="ta-attach" type="Jump"/>
+    <edge id="attach-prelaunch-memory" from="ta-prelaunch-call" to="ta-memory" type="Trace" condition="!this.isIsolatedProcess &amp;&amp; TextUtils.equals(str2, str)" when="true"/>
+    <edge id="attach-memory-fast" from="ta-memory" to="ta-fast-submit" type="Trace"/>
+    <edge id="attach-fast-build" from="ta-fast-submit" to="ta-bootstrap-build" type="Trace"/>
+    <edge id="attach-prelaunch-build" from="ta-prelaunch-call" to="ta-bootstrap-build" type="Trace" condition="!this.isIsolatedProcess &amp;&amp; !TextUtils.equals(str2, str)" when="true"/>
+    <edge id="attach-build-return" from="ta-bootstrap-build" to="ta-attach" type="Jump"/>
+  </graph>
+  <graph id="ta-prelaunch" name="PreLaunch · 崩溃初始化与进程分派">
+    <instance node="ta-prelaunch-select">
       <position x="40" y="40"/>
-    </instance><instance node="ta-flexa">
+    </instance>
+    <instance node="ta-prelaunch-run">
       <position x="340" y="40"/>
-    </instance><instance node="ta-bundle-j">
-      <position x="640" y="40"/>
-    </instance><instance node="ta-bundle-k">
-      <position x="940" y="40"/>
-    </instance><instance node="ta-inject">
-      <position x="1240" y="40"/>
-    </instance><edge id="ab-bundle-flexa" from="ta-bundle" to="ta-flexa" type="Call" condition="isMainProcess()" when="true"/><edge id="ab-flexa-j" from="ta-flexa" to="ta-bundle-j" type="Call"/><edge id="ab-j-k" from="ta-bundle-j" to="ta-bundle-k" type="Call" condition="BundleInfoManager.instance().isFlexaEnabled()" when="true"/><edge id="ab-k-inject" from="ta-bundle-k" to="ta-inject" type="Call"/></graph><graph id="ta-hotfix" name="热修复 · IpChange 与补丁加载">
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-  <instance node="ta-patch-entry" targetGraph="ta-prelaunch" targetNode="ta-patch-entry">
-      <position x="40" y="40"/>
-    </instance><instance node="ta-patch-load">
-      <position x="340" y="40"/>
-    </instance><instance node="ta-patch-field">
-      <position x="640" y="40"/>
-    </instance><instance node="ta-ip-interface">
+    </instance>
+    <instance node="ta-prelaunch-crash">
       <position x="340" y="240"/>
-    </instance><instance node="ta-patch-branch">
-      <position x="40" y="240"/>
-    </instance><instance node="ta-attach">
+    </instance>
+    <instance node="ta-main-prelaunch">
+      <position x="640" y="40"/>
+    </instance>
+    <instance node="ta-child-prelaunch">
       <position x="640" y="240"/>
-    </instance><edge id="hf-entry-load" from="ta-patch-entry" to="ta-patch-load" type="Trace"/><edge id="hf-load-field" from="ta-patch-load" to="ta-patch-field" type="Call"/><edge id="hf-field-ip" from="ta-patch-field" to="ta-ip-interface" type="DataFlow"/><edge id="hf-field-branch" from="ta-patch-field" to="ta-patch-branch" type="DataFlow"/><edge id="hf-branch-ip" from="ta-patch-branch" to="ta-ip-interface" type="Jump" condition="ipChange instanceof IpChange" when="true"/><edge id="hf-branch-attach" from="ta-patch-branch" to="ta-attach" type="Jump" condition="ipChange instanceof IpChange" when="false"/><edge id="hf-ip-attach" from="ta-ip-interface" to="ta-attach" type="动态分派" condition="ipChange instanceof IpChange" when="true"/><edge id="hf-attach-branch" from="ta-attach" to="ta-patch-branch" type="Trace"/></graph><graph id="mf-components" name="Manifest · Application 与组件入口">
-    
-    
-    
-    
-    
-    
-    
-    
-    
-  <instance node="mf-app">
+    </instance>
+    <instance node="ta-mini-prelaunch">
+      <position x="640" y="440"/>
+    </instance>
+    <instance node="ta-patch-entry" targetGraph="ta-hotfix" targetNode="ta-patch-load">
+      <position x="940" y="40"/>
+    </instance>
+    <instance node="ta-queuedwork" targetGraph="ta-sp" targetNode="ta-queuedwork">
+      <position x="940" y="240"/>
+    </instance>
+    <edge id="pre-select-run" from="ta-prelaunch-select" to="ta-prelaunch-run" type="Trace"/>
+    <edge id="pre-run-crash" from="ta-prelaunch-run" to="ta-prelaunch-crash" type="Call"/>
+    <edge id="pre-run-main" from="ta-prelaunch-run" to="ta-main-prelaunch" type="动态分派" condition="!str2.startsWith(&quot;:gpu_process&quot;) &amp;&amp; !z &amp;&amp; TextUtils.equals(str, str2)" when="true"/>
+    <edge id="pre-run-child" from="ta-prelaunch-run" to="ta-child-prelaunch" type="动态分派" condition="!str2.startsWith(&quot;:gpu_process&quot;) &amp;&amp; !z &amp;&amp; !TextUtils.equals(str, str2)" when="true"/>
+    <edge id="pre-run-mini" from="ta-prelaunch-run" to="ta-mini-prelaunch" type="动态分派" condition="str2.startsWith(&quot;:gpu_process&quot;) || z" when="true"/>
+    <edge id="pre-main-patch" from="ta-main-prelaunch" to="ta-patch-entry" type="Call"/>
+    <edge id="pre-child-patch" from="ta-child-prelaunch" to="ta-patch-entry" type="Call"/>
+    <edge id="pre-main-queuedwork" from="ta-main-prelaunch" to="ta-queuedwork" type="Trace"/>
+    <edge id="pre-child-queuedwork" from="ta-child-prelaunch" to="ta-queuedwork" type="Trace"/>
+  </graph>
+  <graph id="ta-sp" name="SharedPreferences · 预取、FastSP 与 QueuedWork">
+    <instance node="ta-sp-preload">
       <position x="40" y="40"/>
-    </instance><instance node="mf-appfactory">
-      <position x="40" y="240"/>
-    </instance><instance node="mf-welcome">
+    </instance>
+    <instance node="ta-context-flags">
       <position x="340" y="40"/>
-    </instance><instance node="ta-welcome">
-      <position x="640" y="40"/>
-    </instance><instance node="mf-network">
+    </instance>
+    <instance node="ta-sp-executor">
       <position x="340" y="240"/>
-    </instance><edge id="mf-app-factory" from="mf-app" to="mf-appfactory" type="Declaration"/><edge id="mf-app-welcome" from="mf-app" to="mf-welcome" type="Declaration"/><edge id="mf-app-network" from="mf-app" to="mf-network" type="Declaration"/><edge id="mf-welcome-code" from="mf-welcome" to="ta-welcome" type="Declaration"/></graph></duckgraph>
+    </instance>
+    <instance node="ta-sp-cache">
+      <position x="1040" y="40"/>
+    </instance>
+    <instance node="ta-memory">
+      <position x="40" y="440"/>
+    </instance>
+    <instance node="ta-n1x-switch">
+      <position x="40" y="640"/>
+    </instance>
+    <instance node="ta-fast-cache">
+      <position x="340" y="640"/>
+    </instance>
+    <instance node="ta-fast-factory">
+      <position x="640" y="640"/>
+    </instance>
+    <instance node="ta-xs80">
+      <position x="940" y="640"/>
+    </instance>
+    <instance node="ta-fast-submit">
+      <position x="40" y="840"/>
+    </instance>
+    <instance node="ta-fast-runnable">
+      <position x="340" y="840"/>
+    </instance>
+    <instance node="ta-queuedwork">
+      <position x="1040" y="440"/>
+    </instance>
+    <edge id="sp-preload-context" from="ta-sp-preload" to="ta-context-flags" type="Call"/>
+    <edge id="sp-preload-executor" from="ta-sp-preload" to="ta-sp-executor" type="Call"/>
+    <edge id="sp-preload-cache" from="ta-sp-preload" to="ta-sp-cache" type="DataFlow"/>
+    <edge id="sp-memory-switch" from="ta-memory" to="ta-n1x-switch" type="Trace"/>
+    <edge id="sp-switch-fastcache" from="ta-n1x-switch" to="ta-fast-cache" type="Call"/>
+    <edge id="sp-submit-runnable" from="ta-fast-submit" to="ta-fast-runnable" type="Trace"/>
+    <edge id="sp-runnable-fastcache" from="ta-fast-runnable" to="ta-fast-cache" type="Call" condition="!($ipChange instanceof IpChange)" when="true"/>
+    <edge id="sp-fastcache-factory" from="ta-fast-cache" to="ta-fast-factory" type="Call" condition="sharedPreferencesCreate == null" when="true"/>
+    <edge id="sp-factory-xs80" from="ta-fast-factory" to="ta-xs80" type="Call" condition="this.f5888a.contains(str)" when="true"/>
+    <edge id="sp-xs80-cache" from="ta-xs80" to="ta-sp-cache" type="Trace" condition="!xs80.c" when="true"/>
+    <edge id="sp-queuedwork-cache" from="ta-queuedwork" to="ta-sp-cache" type="机制关联"/>
+  </graph>
+  <graph id="ta-bootstrap" name="bootstrap · 代理选择与延迟启动">
+    <instance node="ta-gi2">
+      <position x="40" y="40"/>
+    </instance>
+    <instance node="ta-delegate-select">
+      <position x="340" y="40"/>
+    </instance>
+    <instance node="ta-delegate-process">
+      <position x="640" y="40"/>
+    </instance>
+    <instance node="ta-privacy">
+      <position x="640" y="240"/>
+    </instance>
+    <instance node="ta-privacy-resume">
+      <position x="940" y="240"/>
+    </instance>
+    <instance node="ta-delegate-normal">
+      <position x="940" y="40"/>
+    </instance>
+    <instance node="ta-deferred">
+      <position x="1240" y="40"/>
+    </instance>
+    <instance node="ta-default">
+      <position x="640" y="440"/>
+    </instance>
+    <instance node="ta-tao-e">
+      <position x="1240" y="240"/>
+    </instance>
+    <instance node="ta-tao-f">
+      <position x="1240" y="440"/>
+    </instance>
+    <instance node="ta-ra">
+      <position x="340" y="240"/>
+    </instance>
+    <instance node="ta-sto">
+      <position x="940" y="600"/>
+    </instance>
+    <edge id="boot-gi2-select" from="ta-gi2" to="ta-delegate-select" type="Call" condition="b.compareAndSet(false, true)" when="true"/>
+    <edge id="boot-gi2-default" from="ta-gi2" to="ta-default" type="代理选择" condition="b.compareAndSet(false, true)" when="false"/>
+    <edge id="boot-select-process" from="ta-delegate-select" to="ta-delegate-process" type="Call"/>
+    <edge id="boot-select-privacy" from="ta-delegate-select" to="ta-privacy" type="代理选择" condition="r41VarG == null &amp;&amp; !b2n.e(application)" when="true"/>
+    <edge id="boot-select-normal" from="ta-delegate-select" to="ta-delegate-normal" type="Call" condition="r41VarG == null &amp;&amp; b2n.e(application) &amp;&amp; !va7.f(application)" when="true"/>
+    <edge id="boot-select-deferred" from="ta-delegate-select" to="ta-deferred" type="代理选择" condition="r41VarG == null &amp;&amp; b2n.e(application) &amp;&amp; va7.f(application)" when="true"/>
+    <edge id="boot-process-deferred" from="ta-delegate-process" to="ta-deferred" type="代理选择" condition="!(&quot;com.taobao.taobao:channel&quot;.equals(b8lVar.b) &amp;&amp; !ADaemon.optChannelSyncLaunch(context)) &amp;&amp; !TextUtils.equals(b8lVar.f15072a, b8lVar.b)" when="true"/>
+    <edge id="boot-privacy-ra" from="ta-privacy" to="ta-ra" type="Trace"/>
+    <edge id="boot-privacy-resume" from="ta-privacy" to="ta-privacy-resume" type="后续事件"/>
+    <edge id="boot-resume-normal" from="ta-privacy-resume" to="ta-delegate-normal" type="Call"/>
+    <edge id="boot-deferred-ra" from="ta-deferred" to="ta-ra" type="Trace"/>
+    <edge id="boot-deferred-normal" from="ta-deferred" to="ta-delegate-normal" type="后续启动请求"/>
+    <edge id="boot-normal-tao-e" from="ta-delegate-normal" to="ta-tao-e" type="代理选择" condition="!BootstrapMode.p() || !va7.a(context)" when="true"/>
+    <edge id="boot-normal-tao-f" from="ta-delegate-normal" to="ta-tao-f" type="代理选择" condition="BootstrapMode.p() &amp;&amp; va7.a(context)" when="true"/>
+    <edge id="boot-normal-sto" from="ta-delegate-normal" to="ta-sto" type="Trace"/>
+    <edge id="boot-tao-f-sto" from="ta-tao-f" to="ta-sto" type="DataFlow"/>
+  </graph>
+  <graph id="ta-oncreate" name="onCreate · 父类、AppBundle 与代理通知">
+    <instance node="ta-create">
+      <position x="40" y="40"/>
+    </instance>
+    <instance node="ta-parent-create">
+      <position x="340" y="40"/>
+    </instance>
+    <instance node="ta-create-isolated">
+      <position x="340" y="240"/>
+    </instance>
+    <instance node="ta-bundle">
+      <position x="640" y="40"/>
+    </instance>
+    <instance node="ta-d51-f">
+      <position x="640" y="240"/>
+    </instance>
+    <instance node="ta-bundle-runnable" targetGraph="ta-appbundle" targetNode="ta-flexa-builder-a">
+      <position x="640" y="440"/>
+    </instance>
+    <instance node="ta-bootstrap-create" targetGraph="ta-bootstrap" targetNode="ta-gi2">
+      <position x="940" y="40"/>
+    </instance>
+    <instance node="ta-deferred-create">
+      <position x="1240" y="240"/>
+    </instance>
+    <instance node="ta-idle">
+      <position x="1540" y="240"/>
+    </instance>
+    <instance node="ta-tao-create">
+      <position x="1240" y="40"/>
+    </instance>
+    <instance node="ta-privacy-oncreate">
+      <position x="1240" y="440"/>
+    </instance>
+    <instance node="ta-tao-f-oncreate">
+      <position x="1240" y="600"/>
+    </instance>
+    <instance node="ta-default">
+      <position x="1240" y="760"/>
+    </instance>
+    <edge id="oc-create-parent" from="ta-create" to="ta-parent-create" type="Call"/>
+    <edge id="oc-create-isolated" from="ta-create" to="ta-create-isolated" type="Jump" condition="this.isIsolatedProcess" when="true"/>
+    <edge id="oc-create-bundle" from="ta-create" to="ta-bundle" type="Call" condition="!this.isIsolatedProcess" when="true"/>
+    <edge id="oc-create-bootstrap" from="ta-create" to="ta-bootstrap-create" type="动态分派" condition="this.bootstrap != null" when="true"/>
+    <edge id="oc-bundle-d51f" from="ta-bundle" to="ta-d51-f" type="Call" condition="isMainProcess()" when="true"/>
+    <edge id="oc-d51f-runnable" from="ta-d51-f" to="ta-bundle-runnable" type="动态分派" condition="!($ipChange instanceof IpChange)" when="true"/>
+    <edge id="oc-isolated-return" from="ta-create-isolated" to="ta-create" type="Jump"/>
+    <edge id="oc-bootstrap-deferred" from="ta-bootstrap-create" to="ta-deferred-create" type="动态分派"/>
+    <edge id="oc-bootstrap-tao-e" from="ta-bootstrap-create" to="ta-tao-create" type="动态分派"/>
+    <edge id="oc-bootstrap-privacy" from="ta-bootstrap-create" to="ta-privacy-oncreate" type="动态分派"/>
+    <edge id="oc-bootstrap-tao-f" from="ta-bootstrap-create" to="ta-tao-f-oncreate" type="动态分派"/>
+    <edge id="oc-bootstrap-default" from="ta-bootstrap-create" to="ta-default" type="动态分派"/>
+    <edge id="oc-deferred-idle-sub" from="ta-deferred-create" to="ta-idle" type="Trace" condition="!this.g" when="true"/>
+    <edge id="oc-deferred-idle-msg" from="ta-deferred-create" to="ta-idle" type="后续事件" condition="message.what == 100" when="true"/>
+  </graph>
+  <graph id="ta-appbundle" name="AppBundle · Flexa 与 ClassLoader">
+    <instance node="ta-bundle">
+      <position x="40" y="40"/>
+    </instance>
+    <instance node="ta-d51-f">
+      <position x="340" y="40"/>
+    </instance>
+    <instance node="ta-bundle-runnable">
+      <position x="640" y="40"/>
+    </instance>
+    <instance node="ta-flexa-builder-a">
+      <position x="940" y="40"/>
+    </instance>
+    <instance node="ta-flexa">
+      <position x="1240" y="40"/>
+    </instance>
+    <instance node="ta-bundle-j">
+      <position x="940" y="240"/>
+    </instance>
+    <instance node="ta-bundle-k">
+      <position x="1240" y="240"/>
+    </instance>
+    <instance node="ta-inject">
+      <position x="1540" y="240"/>
+    </instance>
+    <edge id="ab-bundle-d51f" from="ta-bundle" to="ta-d51-f" type="Call" condition="isMainProcess()" when="true"/>
+    <edge id="ab-d51f-runnable" from="ta-d51-f" to="ta-bundle-runnable" type="动态分派" condition="!($ipChange instanceof IpChange)" when="true"/>
+    <edge id="ab-runnable-builder" from="ta-bundle-runnable" to="ta-flexa-builder-a" type="Call" condition="!($ipChange instanceof IpChange)" when="true"/>
+    <edge id="ab-builder-flexa" from="ta-flexa-builder-a" to="ta-flexa" type="Call" condition="!($ipChange instanceof IpChange)" when="true"/>
+    <edge id="ab-runnable-j" from="ta-bundle-runnable" to="ta-bundle-j" type="Call" condition="!($ipChange instanceof IpChange)" when="true"/>
+    <edge id="ab-j-k" from="ta-bundle-j" to="ta-bundle-k" type="Call" condition="BundleInfoManager.instance().isFlexaEnabled()" when="true"/>
+    <edge id="ab-k-inject" from="ta-bundle-k" to="ta-inject" type="Call"/>
+  </graph>
+  <graph id="ta-hotfix" name="热修复 · IpChange 与补丁加载">
+    <instance node="ta-patch-entry" targetGraph="ta-prelaunch" targetNode="ta-patch-entry">
+      <position x="40" y="40"/>
+    </instance>
+    <instance node="ta-patch-load">
+      <position x="340" y="40"/>
+    </instance>
+    <instance node="ta-patch-field">
+      <position x="640" y="40"/>
+    </instance>
+    <instance node="ta-ip-interface">
+      <position x="340" y="240"/>
+    </instance>
+    <instance node="ta-patch-branch">
+      <position x="40" y="240"/>
+    </instance>
+    <instance node="ta-attach">
+      <position x="640" y="240"/>
+    </instance>
+    <edge id="hf-entry-load" from="ta-patch-entry" to="ta-patch-load" type="Trace"/>
+    <edge id="hf-load-field" from="ta-patch-load" to="ta-patch-field" type="Call"/>
+    <edge id="hf-field-ip" from="ta-patch-field" to="ta-ip-interface" type="DataFlow"/>
+    <edge id="hf-field-branch" from="ta-patch-field" to="ta-patch-branch" type="DataFlow"/>
+    <edge id="hf-branch-ip" from="ta-patch-branch" to="ta-ip-interface" type="Call" condition="ipChange instanceof IpChange" when="true"/>
+    <edge id="hf-branch-attach" from="ta-patch-branch" to="ta-attach" type="Jump" condition="ipChange instanceof IpChange" when="false"/>
+    <edge id="hf-attach-branch" from="ta-attach" to="ta-patch-branch" type="Trace"/>
+  </graph>
+  <graph id="mf-components" name="Manifest · Application 与组件入口">
+    <instance node="mf-app">
+      <position x="40" y="40"/>
+    </instance>
+    <instance node="mf-appfactory">
+      <position x="40" y="240"/>
+    </instance>
+    <instance node="mf-welcome">
+      <position x="340" y="40"/>
+    </instance>
+    <instance node="ta-welcome">
+      <position x="640" y="40"/>
+    </instance>
+    <instance node="mf-network">
+      <position x="340" y="240"/>
+    </instance>
+    <edge id="mf-app-factory" from="mf-app" to="mf-appfactory" type="Declaration"/>
+    <edge id="mf-app-welcome" from="mf-app" to="mf-welcome" type="Declaration"/>
+    <edge id="mf-app-network" from="mf-app" to="mf-network" type="Declaration"/>
+    <edge id="mf-welcome-code" from="mf-welcome" to="ta-welcome" type="Declaration"/>
+  </graph>
+</duckgraph>

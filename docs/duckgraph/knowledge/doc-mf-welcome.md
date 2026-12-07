@@ -4,7 +4,7 @@
 
 <!-- duckgraph:begin id=analysis-1 kind=analysis author=ai -->
 ## 结论
-`com.taobao.tao.welcome.Welcome` 在 Manifest 中声明为 Activity，带 `MAIN`/`LAUNCHER` intent-filter，是桌面启动入口；同时声明了 `singleTop`、`behind` 等启动模式。
+`com.taobao.tao.welcome.Welcome` 在 Manifest 中声明为 Activity，带 `MAIN`/`LAUNCHER` intent-filter，是桌面启动入口；启动模式为 `singleTop`，屏幕方向设置为 `behind`。
 
 ## 注意
 原文指出它“是非常非常简单的包装层，实际内容还不知道在什么地方被包装着”；具体页面逻辑在 `Welcome.onCreate()` 和 `HostController` 里。

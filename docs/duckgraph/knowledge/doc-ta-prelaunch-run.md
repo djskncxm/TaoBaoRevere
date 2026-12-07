@@ -12,7 +12,7 @@
 不能把 `c()` 的 catch 范围扩大成覆盖 `b()` 的全部逻辑。
 
 ## 依据
-- 源码：`decompiled/sources/tb/s9t.java` 第 73–76 行。
+- 源码：`decompiled/sources/tb/s9t.java` 第 72–82 行。
 - 原文：`docs/淘宝分析/1_应用外侧分析/二、TaobaoApplication分析.md` 第 330–341、471–483 行。
 <!-- duckgraph:end id=analysis-1 -->
 
